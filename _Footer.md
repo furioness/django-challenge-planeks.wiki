@@ -1,1 +1,1 @@
-Here could be your AD
+Here could be your Ad
